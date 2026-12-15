@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.png" alt="PulseWatch banner" width="100%" />
+</div>
+
 # PulseWatch
 
 **PulseWatch** is a lightweight, self-hostable API & Website Uptime Monitor and Public Status Page built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and zero-dependency persistent JSON storage.
